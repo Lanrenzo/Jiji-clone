@@ -1,0 +1,215 @@
+header {
+    background-color: rgb(62, 171, 62);
+    height: 300px;
+}
+
+.headline {
+    box-shadow: 1px 1px rgb(19, 130, 19);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 100%;
+
+}
+
+.nav_button {
+    display: flex;
+    align-items: center;
+}
+
+.button {
+    background-color: orange;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    border-radius: 10px;
+    border-color: orange;
+    margin-left: 20px;
+    margin-right: 30px;
+}
+
+.nav a {
+    color: rgb(249, 249, 249);
+
+}
+
+.nav {
+    min-width: 50px;
+    display: flex;
+    padding-right: 20px;
+    margin-right: 50px;
+}
+
+.p h5 {
+    color: aliceblue;
+    text-align: center;
+    margin: 50px;
+}
+
+.search {
+    justify-self: center;
+    display: flex;
+    border-color: white;
+}
+
+.search select {
+    margin-right: 10px;
+    margin-bottom: 5px;
+    border-color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.search input {
+    margin-bottom: 5px;
+    border-color: transparent;
+    padding: 10px;
+    padding-right: 100px;
+    border-radius: 10px;
+    height: 20px;
+}
+
+.search_input {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.a {
+    border-color: transparent;
+    background-color: transparent;
+}
+
+img {
+    padding-top: 5px;
+}
+main{
+display: flex;
+}
+.section {
+    display: flex;
+    padding: 10px;
+    padding-top: 30px;
+    align-items: start;
+}
+
+.sections {
+    min-width: 30%;
+    border: 1px solid black;
+    overflow: auto;
+}
+
+.link {
+    display: flex;
+}
+
+.cards {
+    padding: 10px;
+    padding-right: 40px;
+    position: relative;
+    min-width: 200px;
+    min-height: 70px;
+
+}
+
+.c {
+    min-height: 90px;
+    min-width: 150px;
+    display: flex;
+    align-items: flex-end;
+    border: 1px solid rgb(108, 204, 123);
+    border-radius: 10px;
+    background-color: rgb(229, 246, 232);
+    padding: 10px;
+    margin-top: 30px;
+}
+.c1{
+    border: 1px solid rgb(84, 75, 231);
+    background-color: rgb(225, 223, 251);
+}
+.cards img {
+    position: absolute;
+    min-width: 90px;
+    top: -0px;
+    
+}
+
+.pictures {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 5px;
+    background-color: aliceblue;
+}
+.arrow {
+    flex-shrink: 0;
+    width: 14px;
+    height: 24px;
+    fill: #a8b0c0;
+  }
+.cars{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    padding-right: 40px;
+    position: relative;
+}
+.price {
+    color: rgb(62, 171, 62);
+    font-weight: bold;
+    padding: 10px;
+}
+h5 {
+    font-weight: bold;
+    margin: 10px;
+}
+.car_section {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(108, 204, 123);
+    border-radius: 10px;
+    background-color: aliceblue;
+    max-width: 250px;
+    margin-right: 10px;
+    overflow: hidden;
+}
+.location_icon{
+    background-color: transparent;
+    display: flex;  
+}
+ .link1{ 
+    display: flex;
+    margin: 10px;
+    margin-top: 0px;
+} 
+.description{
+color: rgb(144, 206, 233);
+padding: 10px;
+}
+.link2{ 
+    display: flex;
+    margin: 10px;
+    margin-top: 0px;
+} 
+.buttons{
+    display: flex;
+    border: none;   
+    
+}
+.buttons1{
+    margin: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.buttons2{
+    margin: 10px;
+    background-color: rgb(244, 249, 249);
+}
+.diamond{
+    color: transparent;
+    margin: 5px;
+}
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #2980B9;
+}
