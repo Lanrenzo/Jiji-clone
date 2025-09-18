@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #container {
+        width: 400px;
+        height: 400px;
+        position: relative;
+        background: yellow;
+    }
+
+    #animate {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        background: red;
+    }
+</style>
+
+<body>
+    <h2>My Website</h2>
+
+    <div id="main">
+        <p>My First Line</p>
+        <p>My second Line</p>
+    </div>
+    <div class="line">My third line</div>
+    <p id="mywebsite"></p>
+    <p id="p1">Hello world!</p>
+    <p class="p2">Old text</p>
+    <p id="demo"></p>
+    <img id="myImage"
+        src="https://www.bing.com/th/id/OIP.7vLviTlCaokIx1m5VI939QHaEK?w=217&h=211&c=8&rs=1&qlt=90&o=6&cb=thwsc5&dpr=1.5&pid=3.1&rm=2"
+        alt=""><BR></BR>
+    <h3>HTML VALIDATION</h3>
+    <form action="" id="form" onsubmit="return validationForm()" method="post">
+        Name: <input type="text" name="fname">
+        <input type="submit" value="submit"><br>
+    </form>
+    <p id="p3">Elements</p>
+    <h3 id="id1">My heading 1</h3>
+    <button type="button" onclick="document.getElementById('id1').style.color = 'red'">Click</button><br>
+    <h2>Animations</h2>
+    <div id="container">
+        <div id="animat"></div>
+    </div>
+    <script>
+        setTimeout(function () {
+            const x = document.getElementById("main")
+            const y = document.getElementsByTagName("p")
+            const z = document.getElementsByClassName("line")
+            const a = document.querySelectorAll("div.line");
+            // document.getElementById("mywebsite").innerHTML = "The First paragraph contains the following sentence: " + x.innerHTML
+            // document.getElementById("mywebsite").innerHTML = "The second paragraph says " + z[0].innerHTML
+            document.getElementById("mywebsite").innerHTML = "The third paragraph is " + a[0].innerHTML
+
+            document.getElementById("p1").innerHTML = "New text";
+            document.getElementsByClassName('p2')[0].innerHTML
+            document.getElementById("myImage").src = "https://www.bing.com/th/id/OIP.cAobzB0mBSlBjpBXbNRdSwHaE7?w=215&h=211&c=8&rs=1&qlt=90&o=6&cb=thwsc5&dpr=1.5&pid=3.1&rm=2";
+            document.getElementById("myImage").width = "50"
+            document.getElementById("myImage").height = "50"
+        }, 2000)
+        document.getElementById("demo").innerHTML = "Date: " + new Date().toLocaleString();
+        document.write(Date());
+
+        function validationForm() {
+            document.getElementByID("form").value
+            if (x == "") {
+                alert("Must be filled");
+                return false;
+            }
+        }
+        // Issue with DOM forms
+        document.getElementById("p3").style.color = "blue"
+    </script>
+
+</body>
+
+</html>
