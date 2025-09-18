@@ -85,9 +85,11 @@ header {
 img {
     padding-top: 5px;
 }
-main{
-display: flex;
+
+main {
+    display: flex;
 }
+
 .section {
     display: flex;
     padding: 10px;
@@ -125,15 +127,17 @@ display: flex;
     padding: 10px;
     margin-top: 30px;
 }
-.c1{
+
+.c1 {
     border: 1px solid rgb(84, 75, 231);
     background-color: rgb(225, 223, 251);
 }
+
 .cards img {
     position: absolute;
     min-width: 90px;
-    top: -0px;
-    
+    top: -5px;
+
 }
 
 .pictures {
@@ -143,28 +147,33 @@ display: flex;
     padding: 5px;
     background-color: aliceblue;
 }
+
 .arrow {
     flex-shrink: 0;
     width: 14px;
     height: 24px;
     fill: #a8b0c0;
-  }
-.cars{
+}
+
+.cars {
     display: flex;
     align-items: center;
     padding: 10px;
     padding-right: 40px;
     position: relative;
 }
+
 .price {
     color: rgb(62, 171, 62);
     font-weight: bold;
     padding: 10px;
 }
+
 h5 {
     font-weight: bold;
     margin: 10px;
 }
+
 .car_section {
     display: flex;
     flex-direction: column;
@@ -175,41 +184,70 @@ h5 {
     margin-right: 10px;
     overflow: hidden;
 }
-.location_icon{
+
+.location_icon {
     background-color: transparent;
-    display: flex;  
+    display: flex;
 }
- .link1{ 
+
+.link1 {
     display: flex;
     margin: 10px;
     margin-top: 0px;
-} 
-.description{
-color: rgb(144, 206, 233);
-padding: 10px;
 }
-.link2{ 
+
+.description {
+    color: rgb(144, 206, 233);
+    padding: 10px;
+}
+
+.link2 {
     display: flex;
     margin: 10px;
     margin-top: 0px;
-} 
-.buttons{
-    display: flex;
-    border: none;   
-    
 }
-.buttons1{
+
+.buttons {
+    display: flex;
+    border: none;
+
+}
+
+.buttons1 {
     margin: 10px;
     background-color: rgb(255, 255, 255);
 }
-.buttons2{
+
+.buttons2 {
     margin: 10px;
     background-color: rgb(244, 249, 249);
 }
-.diamond{
+
+.diamond {
     color: transparent;
     margin: 5px;
 }
-.dropbtn:hover, .dropbtn:focus {
-  background-color: #2980B9;
+.dropdown div {
+    background-color: transparent;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+.dropdown a{
+    display: block;
+    color: rgba(0, 0, 0, 0.689);
+    /*  */
+}
+.dropdown-content{
+    display: none;
+    /* position: absolute; */
+    background-color: f0f8ff;
+    min-width: 160px;
+    z-index: 1;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+     top: 15%;
+    left: 85%;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
 }
